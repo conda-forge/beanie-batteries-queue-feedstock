@@ -22,7 +22,7 @@ requirements:
   run:
     - python >={{ python_min }}
     - pydantic
-    - beanie >=1.20
+    - beanie >=2.4,<3
 
 test:
   imports:
