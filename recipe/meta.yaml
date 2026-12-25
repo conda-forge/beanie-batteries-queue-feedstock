@@ -1,18 +1,18 @@
 {% set name = "beanie-batteries-queue" %}
-{% set version = "0.3.0" %}
+{% set version = "0.5.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/beanie_batteries_queue-{{ version }}.tar.gz
-  sha256: d63bd50a44bcaf7d89fda7d8bc165bbf5ecbbe012c440ba1955e9151d4e057b3
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/beanie_batteries_queue-{{ version }}.tar.gz
+  sha256: 2e7e886cbbefa80fb7a7cb3100e7bbf823dc4e9c762571e22662bc0a8e56a66a
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
